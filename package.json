@@ -1,0 +1,23 @@
+{
+  "name": "user-payout-management-system",
+  "version": "1.0.0",
+  "description": "A comprehensive User Payout Management System for affiliate sales — SDE Intern Assignment",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
+    "seed": "node src/database/seed.js",
+    "test": "npx jest --forceExit --detectOpenHandles"
+  },
+  "keywords": ["payout", "affiliate", "sales", "management"],
+  "author": "Sarthak Jain",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "sql.js": "^1.11.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
